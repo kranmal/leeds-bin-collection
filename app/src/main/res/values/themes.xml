@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.BinDay" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/field</item>
+    </style>
+    <color name="field">#1B7A43</color>
+</resources>

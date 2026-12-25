@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leeds Bin Collection</string>
+    <string name="widget_small_about">Which bin is next, and when.</string>
+    <string name="widget_wide_about">The next bin, with a button for when you’ve put it out.</string>
+    <string name="widget_large_about">The next bin and the ones after it.</string>
+</resources>

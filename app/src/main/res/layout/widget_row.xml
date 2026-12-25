@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="38dp" android:gravity="center_vertical" android:orientation="horizontal">
+    <ImageView android:id="@+id/row_bin" android:layout_width="18dp" android:layout_height="26dp" android:src="@drawable/bin_green" android:importantForAccessibility="no" android:adjustViewBounds="true"  />
+    <TextView android:id="@+id/row_name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:maxLines="1" android:ellipsize="end" android:text="Green bin" android:textColor="@color/widget_text" android:textSize="14sp" />
+    <TextView android:id="@+id/row_when" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:text="Next week" android:textColor="@color/widget_soft" android:textSize="14sp" />
+</LinearLayout>

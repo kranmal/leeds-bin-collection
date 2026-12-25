@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="widget_radius">20dp</dimen>
+    <color name="widget_surface">#FFFFFFFF</color>
+    <color name="widget_text">#FF15191C</color>
+    <color name="widget_soft">#FF586169</color>
+</resources>
