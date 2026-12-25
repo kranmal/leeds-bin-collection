@@ -30,7 +30,17 @@ Enter your postcode, choose your address, and it loads your own collection dates
 
 ## Install
 
-You need Android 8.0 or newer. There is no ready-made download yet, so build it first. You need JDK 17 and the Android SDK (platform 37).
+You need Android 8.0 or newer.
+
+1. On your phone, open the [latest release](https://github.com/kranmal/leeds-bin-collection/releases/latest) and download the `.apk` file.
+2. Open the downloaded file. Android will ask you to allow installs from your browser or files app, because this isn't from the Play Store.
+3. Tap **Install**. Android may offer to scan the app first.
+
+The app doesn't update itself. To update, install the newer `.apk` over the old one, and your address and settings are kept.
+
+## Build it yourself
+
+You need JDK 17 and the Android SDK (platform 37).
 
 **Mac or Linux:**
 
@@ -44,7 +54,7 @@ cd leeds-bin-collection
 
 If the build can't find the Android SDK, set `ANDROID_HOME` to its folder.
 
-This makes `app/build/outputs/apk/release/app-release.apk`. Copy it to your phone and open it. It is signed with your computer's debug key, which is fine for your own phone but not for Google Play.
+This makes `app/build/outputs/apk/release/app-release.apk`. Copy it to your phone and open it. It is signed with your computer's debug key, which is fine for your own phone but not for Google Play. Android won't install your own build over the ready-made one, or the other way round, unless you uninstall the first. That removes your saved address.
 
 ## Use it
 
