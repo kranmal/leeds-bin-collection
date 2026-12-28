@@ -1,6 +1,6 @@
 # Leeds Bin Collection
 
-An Android app that tells you which bin goes out next in Leeds, reminds you the night before, and shows it on your home screen.
+An Android app that tells you which bin goes out next in Leeds, reminds you the night before, and shows it on your home screen. There is also an [iPhone version](#iphone-version) that you build yourself.
 
 Enter your postcode, choose your address, and it loads your own collection dates from Leeds City Council's open data. There is no account, API key or server.
 
@@ -56,6 +56,22 @@ If the build can't find the Android SDK, set `ANDROID_HOME` to its folder.
 
 This makes `app/build/outputs/apk/release/app-release.apk`. Copy it to your phone and open it. It is signed with your computer's debug key, which is fine for your own phone but not for Google Play. Android won't install your own build over the ready-made one, or the other way round, unless you uninstall the first. That removes your saved address.
 
+## iPhone version
+
+The `ios` folder holds a separate iPhone app, written in Swift, with the same screens, reminders and three widgets. There is no ready-made download, so you need a Mac with Xcode, and an iPhone with iOS 18 or newer.
+
+1. Open `ios/LeedsBins.xcodeproj` in Xcode.
+2. For both targets, **LeedsBins** and **BinWidget**, open **Signing & Capabilities** and choose your team.
+3. In the project's build settings, change `APP_ID` to a name of your own, such as `com.example.leedsbins`. Apple lets only one team use each name.
+4. On the iPhone, turn on **Settings > Privacy & Security > Developer Mode**.
+5. Connect the iPhone, choose it at the top of the Xcode window and press **Run**.
+
+With a free Apple account, the app stops opening after 7 days until you run it from Xcode again.
+
+To add a widget, touch and hold the home screen, then tap **Edit > Add Widget** and search for Leeds Bins.
+
+`ios/test.sh` tests the app's logic on a Mac.
+
 ## Use it
 
 1. Enter your postcode and choose your address. The first download is about 150 MB, so use Wi-Fi. The app asks before using mobile data.
@@ -78,6 +94,8 @@ If a date looks wrong, use the [council's own checker](https://www.leeds.gov.uk/
 ## Status
 
 This is an early version. It has automatic tests, and it has been installed on a Pixel 9a, where the small widget was checked. The other two widgets, the weekly update and reminder timing still need more testing on real phones.
+
+The iPhone version has been installed on an iPhone 17. Its screens and widgets were checked in Apple's simulator. Reminders arriving and the weekly update haven't been checked yet.
 
 ## Privacy
 
